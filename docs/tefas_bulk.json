@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T06:32:00.437541+00:00",
+  "generated_at": "2026-12-02T13:38:49.191193+00:00",
   "items": [
     {
       "code": "TLY",
@@ -13,14 +13,14 @@
       "price": null,
       "daily_return": null,
       "date": null,
-      "status": "error: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+      "status": "error: The truth value of a DataFrame is ambiguous. Use a.empty, a.item(), a.any() or a.all()."
     },
     {
       "code": "DFI",
       "price": null,
       "daily_return": null,
       "date": null,
-      "status": "error: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+      "status": "error: The truth value of a DataFrame is ambiguous. Use a.empty, a.item(), a.any() or a.all()."
     }
   ]
 }
